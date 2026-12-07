@@ -1,0 +1,29 @@
+# Датасет CIFAR-100 (превышает лимит GitHub 100 МБ)
+data/
+*.tar.gz
+*.zip
+
+# Виртуальные окружения Python
+.venv/
+venv/
+venv311/
+env/
+
+# Кэш Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Сохранённые веса моделей (если появятся)
+results/saved_models/
+*.pt
+*.pth
+*.pkl
+
+# IDE и системные файлы
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log
